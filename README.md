@@ -2,8 +2,8 @@
 
 Toast is a local meeting notebook and system-wide dictation app. Record a meeting, revisit its transcript and shared-screen snapshots, and connect ChatGPT for enhanced notes and Ask.
 
-**[Download Toast 1.2 Build 36 for Mac](https://github.com/HuanchenBao/Toast-public/releases/download/v1.2-build.36/Toast-1.2-build-36-macOS.dmg)**
-[Release notes](https://github.com/HuanchenBao/Toast-public/releases/tag/v1.2-build.36) · [SHA-256 checksum](https://github.com/HuanchenBao/Toast-public/releases/download/v1.2-build.36/Toast-1.2-build-36-macOS.dmg.sha256)
+**[Download Toast 1.2 Build 36 for Mac](https://github.com/HuanchenBao/Toast-public/releases/download/v1.2-build.36/Toast-1.2-build-36-Mac.dmg)**
+[Release notes](https://github.com/HuanchenBao/Toast-public/releases/tag/v1.2-build.36) · [SHA-256 checksum](https://github.com/HuanchenBao/Toast-public/releases/download/v1.2-build.36/Toast-1.2-build-36-Mac.dmg.sha256)
 
 Requires an **Apple silicon Mac with macOS 26 or later**. The installer is Developer ID signed and Apple-notarized.
 
