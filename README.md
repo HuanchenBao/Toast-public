@@ -1,19 +1,27 @@
 # Toast for Mac
 
-Toast records and transcribes meetings, keeps notes and snapshots alongside the transcript, and can generate enhanced notes and answers through a connected ChatGPT account. It also offers local system-wide dictation.
+Toast records meetings you choose and turns them into transcripts and notes you can search and share. It also offers system-wide Fn dictation with local speech recognition and optional formatting.
 
-**[Download Toast 1.2 Build 42](https://github.com/HuanchenBao/Toast-public/releases/download/v1.2-build.42/Toast-1.2-build-42-macOS.dmg)**
+**[Download Toast 1.2 · Build 46 for Mac](https://github.com/HuanchenBao/Toast-public/releases/download/v1.2-build.46/Toast-1.2-build-46-macOS.dmg)**
 
-[Release notes and SHA-256](https://github.com/HuanchenBao/Toast-public/releases/tag/v1.2-build.42)
+[Release notes](https://github.com/HuanchenBao/Toast-public/releases/tag/v1.2-build.46) · [SHA-256 checksum](https://github.com/HuanchenBao/Toast-public/releases/download/v1.2-build.46/Toast-1.2-build-46-macOS.dmg.sha256)
 
-Requires **Apple silicon and macOS 26 or later**. The installer is Developer ID signed and Apple-notarized.
+The installer is Developer ID–signed and Apple-notarized. Requires Apple silicon and macOS 26 or later.
 
-## Get started
+## Install
 
-1. Quit Toast if it’s open. Open the DMG and run **Install Toast.command**. Use Finder or Spotlight for subsequent launches.
-2. Open **Start Here** in the installer for macOS permissions and optional account and model setup. Connect your own eligible ChatGPT account to use enhanced notes and Ask.
-3. For dictation, install the local speech model and enable **Settings → Dictation**. Tap and release **Fn** to start and finish. Use **Esc** to cancel.
+1. Finish any recording and quit Toast.
+2. Open the disk image and run **Install Toast.command**. Upgrades replace the app in place and preserve your notebook and settings.
+3. Open **Start Here.html** on the disk image or **Help → Toast Setup Guide** in the app. Try a fictional meeting before using Toast for an important call.
 
-Open a timed event’s details to share an **Event.ics** attachment and an **Add to Google Calendar** link. A recipient can choose to save a personal copy. Organizer RSVP invitations are available for eligible directly connected Google Calendar events with editing permission.
+## First run
 
-[Report an issue](https://github.com/HuanchenBao/Toast-public/issues) with the Toast build, macOS version, and the meeting or calendar app involved. Use fictional text and links in public reports.
+- Grant Microphone for your voice, Accessibility for supported meeting controls, and Screen & System Audio Recording for supported audio and snapshots.
+- Use Apple Speech for supported meeting transcription or install local Cohere using the included guide. Fn dictation requires Cohere and Input Monitoring.
+- Connect your own eligible ChatGPT account for enhanced notes and Ask. Toast sends relevant meeting text to OpenAI when you use those features. Calendar and Mail setup are optional.
+
+## Build 46
+
+Toast can learn vocabulary from reliable edits to its own dictation, with an Undo action and a list in Settings. In English and Mandarin, Toast reuses learned spellings when pronunciation and nearby words support them. This works with optional Qwen formatting off.
+
+[Report a bug or share feedback](https://github.com/HuanchenBao/Toast-public/issues). Include the build number, macOS version, and steps to reproduce. Keep private meeting material out of public reports.
