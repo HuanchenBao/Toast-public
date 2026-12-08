@@ -2,26 +2,22 @@
 
 Toast records meetings you choose and turns them into transcripts and notes you can search and share. It also offers system-wide Fn dictation with local speech recognition and optional formatting.
 
-**[Download Toast 1.2 · Build 46 for Mac](https://github.com/HuanchenBao/Toast-public/releases/download/v1.2-build.46/Toast-1.2-build-46-macOS.dmg)**
+**[Download Toast 1.2 · Build 48 for Mac](https://github.com/HuanchenBao/Toast-public/releases/download/v1.2-build.48/Toast-1.2-build-48-macOS.dmg)**
 
-[Release notes](https://github.com/HuanchenBao/Toast-public/releases/tag/v1.2-build.46) · [SHA-256 checksum](https://github.com/HuanchenBao/Toast-public/releases/download/v1.2-build.46/Toast-1.2-build-46-macOS.dmg.sha256)
+[Release notes](https://github.com/HuanchenBao/Toast-public/releases/tag/v1.2-build.48) · [SHA-256 checksum](https://github.com/HuanchenBao/Toast-public/releases/download/v1.2-build.48/Toast-1.2-build-48-macOS.dmg.sha256)
 
 The installer is Developer ID–signed and Apple-notarized. Requires Apple silicon and macOS 26 or later.
 
-## Install
+## Install and set up
 
 1. Finish any recording and quit Toast.
-2. Open the disk image and run **Install Toast.command**. Upgrades replace the app in place and preserve your notebook and settings.
-3. Open **Start Here.html** on the disk image or **Help → Toast Setup Guide** in the app. Try a fictional meeting before using Toast for an important call.
+2. Open the disk image and run **Install Toast.command**. Upgrades preserve your notebook and settings.
+3. Open **Start Here.html** on the disk image or **Help → Toast Setup Guide** in the app. Grant the permissions for the features you want to use. Try a fictional meeting before relying on Toast for an important call.
 
-## First run
+Use Apple Speech for supported meeting transcription or follow the guide to install local Cohere. Cohere is required for Fn dictation. Optional local Qwen handles Standard formatting and Polish. Calendar, ChatGPT, and email sharing use accounts you connect yourself. Enhanced notes and Ask send relevant meeting text to OpenAI when used.
 
-- Grant Microphone for your voice, Accessibility for supported meeting controls, and Screen & System Audio Recording for supported audio and snapshots.
-- Use Apple Speech for supported meeting transcription or install local Cohere using the included guide. Fn dictation requires Cohere and Input Monitoring.
-- Connect your own eligible ChatGPT account for enhanced notes and Ask. Toast sends relevant meeting text to OpenAI when you use those features. Calendar and Mail setup are optional.
+## Build 48
 
-## Build 46
+**Polish** is an opt-in setting under **Settings → Dictation**. It can shorten and rephrase dictation in the original language, with a local check for consequential changes and a Standard fallback. Both modes also repair clear sentence boundary errors. **Tools → Copy Original Dictation** keeps the original available for ten minutes.
 
-Toast can learn vocabulary from reliable edits to its own dictation, with an Undo action and a list in Settings. In English and Mandarin, Toast reuses learned spellings when pronunciation and nearby words support them. This works with optional Qwen formatting off.
-
-[Report a bug or share feedback](https://github.com/HuanchenBao/Toast-public/issues). Include the build number, macOS version, and steps to reproduce. Keep private meeting material out of public reports.
+[Report a bug or share feedback](https://github.com/HuanchenBao/Toast-public/issues). Include your Toast build, macOS version, and steps to reproduce. Keep private meeting material out of public reports.
